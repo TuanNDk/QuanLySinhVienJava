@@ -23,32 +23,32 @@ public class App {
             sc.nextLine();
 
             switch (choice) {
-                case 1:
+                case 1 -> {
                     System.out.println("\n--- Add Student ---\n");
                     manager.addStudent(sc);
-                    break;
-                case 2:
+                }
+                case 2 -> {
                     System.out.println("\n--- Show List Students ---\n");
                     manager.viewStudent();
-                    break;
-                case 3:
+                }
+                case 3 -> {
                     System.out.println("\n--- Find Student ---\n");
                     manager.findStudentBySvID(sc);
-                    break;
-                case 4:
+                }
+                case 4 -> {
                     System.out.println("\n--- Update Student Information ---\n");
                     manager.updateStudentBySvID(sc);
-                    break;
-                case 5:
+                }
+                case 5 -> {
                     System.out.println("\n--- Delete Student ---\n");
                     manager.deleteStudentBySvID(sc);
-                    break;
-                case 0:
+                }
+                case 0 -> {
                     System.out.println("\n--- Exit ---\n");
                     return;
-                default:
+                }
+                default ->
                     System.out.println("--- Error ---");
-                    break;
             }
         } while (choice != 0);
     }

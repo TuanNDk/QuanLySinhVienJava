@@ -285,11 +285,11 @@ public class StudentService {
                 }
 
                 StringJoiner errorMessages = new StringJoiner("\n ");
-                
+
                 if (!ValidationUtils.isValidName(std.getSvName())) {
                     errorMessages.add("==> Invalid Student Name: " + std.getSvName());
                 }
-                
+
                 if (!ValidationUtils.isValidAdd(std.getAddress())) {
                     errorMessages.add("==> Invalid Student Address: " + std.getAddress());
                 }
@@ -370,12 +370,12 @@ public class StudentService {
                 if (line.trim().isEmpty()) {
                     continue;
                 }
-
+                
                 Students std = parseStudents(line, 0);
                 if (std == null) {
                     continue;
                 }
-
+                
                 if (std.getSvID().equalsIgnoreCase(studentId)) {
                     System.out.println("\n--- Student with Student ID: " + studentId + " ---");
                     listStudents.add(std);
