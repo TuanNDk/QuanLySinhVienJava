@@ -1,0 +1,3 @@
+1;SV1;Tuan;1991;Thai Binh;10.0
+2;SV2;Hieu;2000;Ha Nam;35.0
+3;SV3;Phuc;1997;TPHCM;66.8
