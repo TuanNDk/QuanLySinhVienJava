@@ -35,7 +35,7 @@ public class StudentService {
                     System.out.println("\n==> File creation failed <==");
                 }
             } catch (IOException e) {
-                System.out.println("\n==> Create file failed! " + e.getMessage());
+                System.out.println("\n==> Error: " + e.getMessage());
             }
         } else {
             System.out.println("\n==> File already exists <==");
@@ -285,6 +285,14 @@ public class StudentService {
                 }
 
                 StringJoiner errorMessages = new StringJoiner("\n ");
+                
+                if (!ValidationUtils.isValidName(std.getSvName())) {
+                    errorMessages.add("==> Invalid Student Name: " + std.getSvName());
+                }
+                
+                if (!ValidationUtils.isValidAdd(std.getAddress())) {
+                    errorMessages.add("==> Invalid Student Address: " + std.getAddress());
+                }
 
                 if (!ValidationUtils.isValidDOB(std.getDOB())) {
                     errorMessages.add("==> Invalid Student DOB: " + std.getDOB());
